@@ -1,0 +1,12 @@
+# Read from the PR base branch. A custom ignore list replaces Droid's defaults,
+# so build, coverage, and generated outputs are listed again here.
+review_depth: deep
+review_ignore_paths:
+  - "**/package-lock.json"
+  - "**/pnpm-lock.yaml"
+  - "**/yarn.lock"
+  - "dist/**"
+  - "build/**"
+  - "coverage/**"
+  - "**/*.generated.*"
+  - "**/*.map"
